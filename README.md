@@ -1,27 +1,27 @@
-# Hi, I'm Collin Burleigh
+# Collin Burleigh
 
-**Software engineer focused on Python backend and full-stack applications.**
-
-I build software around real workflows, from inventory and picking tools to file organization and field operations. I like taking a problem from the first conversation through implementation, launch, and the fixes that follow.
+I’m a software engineer in New Hampshire. At Historia Emporium, I went from picking orders with a barcode scanner to writing the software that ran on it. I work mostly in Python and I’m looking for a backend role.
 
 ## Selected work
 
-- **[M2 InstaCount](https://m2instacount.com/):** Built a Python, Flask, React, and PostgreSQL application for Magento inventory, receiving, and scanner-based Veeqo picking. One roughly 4,500-SKU year-end count took 22 hours, down from 42. I continue to maintain and extend the app for Historia Emporium and manage its SEO and Google Search Console.
-- **[Sentinel Insulation](https://sentinelinsulation.com/):** Built a custom quote tool and expanded it into a mobile-friendly field operations app with Next.js, TypeScript, and Supabase. It covers scheduling, work tickets, materials, supplier comparisons, and job financials. Supabase Row Level Security and server checks limit installers to assigned jobs and keep financial records with office staff. I also rebuilt the WordPress site and manage its SEO.
-- **[AutoSortPro](https://autosortpro.com/#impact):** Built a file organization app with FastAPI, Electron, React, and PostgreSQL, integrating OCR, AI metadata, Auth0, Stripe, and AWS. During its operation, 132 active users organized 12.5K+ files. The service has since shut down.
-- **OpenHome:** Built a small therapist-style voice app on an evolving OS using the OpenAI API. It summarized stored JSON conversations to provide context for longer chats.
+### [M2 InstaCount](https://www.collinburleigh.com/project#project-m2)
 
-## Technical skills
+I built a barcode app for receiving shipments and counting inventory. Our year-end count of about 4,500 SKUs took 22 hours, down from 42.
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Backend and data:** FastAPI, Flask, PostgreSQL, Supabase, REST APIs, pytest
-- **Frontend and desktop:** Next.js, React, Electron, Tailwind CSS, HTML/CSS
-- **Cloud and integrations:** AWS, Vercel, Magento 2 API, Veeqo API, Auth0, Stripe, OpenAI API, Git
+When our picking tool kept breaking, I added a React screen that ran in the browser on our Android scanner. The Python backend uses Flask and connects to the Magento and Veeqo APIs. I still maintain the app for Historia.
 
-I moved from order fulfillment into software development at Historia Emporium after completing Flatiron School's Software Engineering program in 2023. I left Historia in August 2026 and continue to work on M2 InstaCount for the business. I currently work as an Order Selector at US Foods alongside independent software development.
+[How we measured the count and picking times](https://m2instacount.com/magento-inventory-case-study/)
 
-## Connect
+### [Sentinel Insulation](https://www.collinburleigh.com/project/sentinel-quote-builder)
 
-- [Portfolio and résumé](https://www.collinburleigh.com/resume)
-- [LinkedIn](https://www.linkedin.com/in/burleighcollin/)
-- [Email](mailto:me@collinburleigh.com)
+A quote builder I wrote for Sentinel grew into a web app for scheduling crews, ordering materials and tracking job costs. Installers can open their work tickets on a phone. Supabase row-level security and server-side checks keep pricing and commissions private, even when someone shares a document link.
+
+### [AutoSortPro](https://autosortpro.com/#impact)
+
+I built a FastAPI backend and an Electron desktop app that made scanned documents searchable with OCR. Before the service closed, 132 active users organized more than 12,500 files.
+
+## Other work
+
+I take on freelance development projects. I also built a grant-funded voice journal for OpenHome using Python and the OpenAI API. The prototype stored conversations as JSON and included summaries in later prompts.
+
+[Portfolio](https://www.collinburleigh.com/) · [Résumé](https://www.collinburleigh.com/resume) · [LinkedIn](https://www.linkedin.com/in/burleighcollin/) · [me@collinburleigh.com](mailto:me@collinburleigh.com)
