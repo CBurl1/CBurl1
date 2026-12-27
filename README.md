@@ -16,7 +16,7 @@ When our picking tool kept breaking, I added a React screen that ran in the brow
 
 A quote builder I wrote for Sentinel grew into a web app for scheduling crews, ordering materials and tracking job costs. Installers can open their work tickets on a phone. Supabase row-level security and server-side checks keep pricing and commissions private, even when someone shares a document link.
 
-### [AutoSortPro](https://autosortpro.com/#impact)
+### [AutoSortPro](https://autosortpro.vercel.app/#impact)
 
 I built a FastAPI backend and an Electron desktop app that made scanned documents searchable with OCR. Before the service closed, 132 active users organized more than 12,500 files.
 
